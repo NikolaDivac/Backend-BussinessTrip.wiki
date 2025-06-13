@@ -1,82 +1,155 @@
-# Auftrag klären:
-Der Auftrag besteht darin, ein gemeinsames Webprojekt zu entwickeln. Anfangs dachten wir, dass zwei separate Repositories (Frontend & Backend) notwendig seien, haben aber erfahren, dass wir dies in einem Projekt zusammenführen sollen. Ziel ist die Entwicklung einer Anwendung mit klarer Rollenverteilung zwischen Frontend und Backend.
+# I – Informationen beschaffen
+1. Auftrag klären:
 
-# **I**nformationen beschaffen:
-Wir haben uns über die Anforderungen des Projekts, die eingesetzten Technologien (z. B. React, Node.js), GitHub Workflows sowie die Aufgabenverteilung informiert. Zusätzlich wurde recherchiert, wie man GitHub Projects zur Projektplanung effektiv nutzen kann.
+Ziel ist die Erstellung einer vollständigen Webanwendung mit Frontend und Backend.
 
-Informationen sortieren, ordnen, werten:
+Zunächst wurden zwei Repositories erstellt, jedoch stellte sich heraus, dass nur ein Projekt gefordert ist.
 
-Informationen zu GitHub-Prozessen wurden aufgeteilt auf die Teammitglieder (z. B. Repository-Verknüpfung, Branch-Strategien).
+2. Informationen beschaffen:
 
-Technische Informationen zu Frameworks wurden analysiert, um den Aufbau und das Zusammenspiel von Frontend und Backend zu verstehen.
+Recherche zu GitHub Workflows (Repositories, Branches, Commits, Push/Pull).
 
-Wesentliches erkennen:
+Vertrautmachen mit Technologien (z. B. React, Node.js).
 
-Das Projekt muss bis zum Abgabetermin funktionsfähig und dokumentiert sein.
+Nutzung von GitHub Projects als Projektplanungs-Tool.
 
-Das Produkt dient als Lern- und Bewertungsprojekt.
+3. Informationen sortieren, ordnen, werten:
 
-Zielgruppe sind Lehrpersonen sowie ggf. andere Lernende zur Präsentation.
+Aufgabenverteilung nach technischen Stärken (z. B. Backend vs. Frontend).
 
-Relevante Funktionen (z. B. API-Anbindung, Benutzeroberfläche, Datenverwaltung) müssen definiert und realisiert werden.
+Git-Probleme (z. B. Push-Probleme) wurden dokumentiert und gemeinsam gelöst.
 
-Fragen beantwortet:
+4. Wesentliches erkennen:
 
-Wie lautet der Auftrag oder die Aufgabe? → Entwicklung einer Webanwendung mit Frontend und Backend.
+Das Projekt dient als Lernnachweis im Modul 431.
 
-Ist die Aufgabenstellung klar? → Ja, nach Rücksprache und Korrektur.
+Es soll klar strukturiert, funktional und dokumentiert sein.
 
-Wozu dient das Produkt? → Lernprojekt mit praktischer Anwendung.
+Zielgruppe sind Lehrpersonen und Projektbeteiligte.
 
-Wer soll damit arbeiten? → Projektteam und betreuende Lehrpersonen.
+Abgabetermin: [Bitte konkretes Datum eintragen, z. B. 15.07.2025].
 
-Wozu soll es genutzt werden? → Zum Nachweis von Kompetenz und für die Bewertung.
+# P – Planen
+1. Ziel definieren:
 
-Bis wann muss die Aufgabe erfüllt sein? → [Abgabetermin eintragen, z. B. 15.07.2025].
+Fertige, funktionierende Webanwendung mit sauberem Code, nutzbarer Oberfläche und funktionierender Datenlogik.
 
-# **P**lanen
-Ziel definieren:
+2. Lösungsweg bestimmen:
 
-Ein funktionierendes Webprojekt mit sauberer Trennung von Frontend und Backend, Versionierung über GitHub, dokumentierter Code und nachvollziehbare Projektplanung.
+Arbeitsteilung: Nikola (z. B. Backend), Bohdan (z. B. Frontend).
 
-Lösungsweg bestimmen:
+GitHub Project für Aufgabenplanung mit Spalten: „To Do“, „In Progress“, „Done“.
 
-Arbeitsaufteilung in Backend- und Frontend-Team.
+3. Arbeitsplan erstellen:
 
-Gemeinsame Nutzung von GitHub Project zur Aufgabenplanung.
+Grobplanung: Setup → Grundfunktionen → Integration → Testing → Dokumentation.
 
-Agile Vorgehensweise mit regelmäßigen Zwischenbesprechungen.
+Aufgaben werden im Board priorisiert und zugewiesen.
 
-Nutzung von gängigen Tools (z. B. Visual Studio Code, GitHub, Postman).
+4. Zeitplanung vornehmen:
 
-Arbeitsplan erstellen:
+Gesamtdauer bis Abgabe mit wöchentlichen Zielen.
 
-Aufgaben im GitHub Project Board festgehalten: „To Do“, „In Progress“, „Done“.
+Pufferzeiten für Probleme oder Änderungen eingeplant.
 
-Jeder übernimmt abwechselnd Entwicklungs- und Testaufgaben.
+Meilensteine z. B. Setup abgeschlossen, erste Verbindung Frontend ↔ Backend, Tests bestanden.
 
-Probleme (z. B. Push-Fehler) werden im Team gelöst oder dokumentiert.
+# E – Entscheiden
+1. Vorgehen festlegen:
 
-Zeitplanung vornehmen:
+Gemeinsame Entscheidung: agile Arbeitsweise, enge Kommunikation über kurze Besprechungen.
 
-Gesamtzeitplan bis Abgabe erstellt.
+GitHub als zentrales Tool für Versionskontrolle und Aufgaben.
 
-Zwischenziele (Meilensteine): Setup, erste Funktionalitäten, Integration, Testphase, Dokumentation.
+2. Verbindliches absprechen und festlegen:
 
-Reservezeit für Fehlerbehebung und Korrekturen eingeplant.
+Zuständigkeiten klar definiert.
 
-Fragen beantwortet:
+Jeder hält sich an Code-Konventionen und Push-Richtlinien.
 
-Welche Prioritäten hat der Auftrag? → Technische Umsetzung, Dokumentation, Zusammenarbeit.
+3. Argumente auflisten und prüfen:
 
-Welche Voraussetzungen und Ressourcen stehen zur Verfügung? → Lokale Rechner, Internet, GitHub, Frameworks (z. B. React, Express), Unterstützung durch Lehrpersonen.
+Vorteile eines zentralen Repositories: bessere Übersicht, einfachere Integration.
 
-Wie ist der Material-, Infrastruktur-, Personal- und Zeitbedarf? → Ausreichend, da zwei Personen im Projekt arbeiten und alle Tools verfügbar sind.
+Entscheidung für moderne Technologien: React für UI, Node.js/Express für Serverlogik.
 
-Ist die zeitliche Planung realistisch? → Ja, mit ausreichenden Pufferzeiten.
+# R – Realisieren
+1. Zielausrichtung überprüfen:
 
-Ist Reservezeit für Unerwartetes eingeplant? → Ja, speziell in der Endphase.
+Regelmäßiger Abgleich mit ursprünglichem Projektziel.
 
-Gibt es Zwischenziele/Meilensteine? Wie sind diese definiert? → Ja, z. B. „Frontend-Setup fertig“, „Backend-Routen funktionieren“, „erste Tests abgeschlossen“.
+Nutzung von GitHub Projects zur Fortschrittskontrolle.
 
-Welches sind die Prüfkriterien? → Funktionalität, Codequalität, Erreichung der Projektziele, Nachvollziehbarkeit, Dokumentation.
+2. Probleme beheben:
+
+Nikola hatte anfangs Probleme mit dem Pushen → gemeinsam gelöst.
+
+Bei technischen Fragen wird zuerst intern gesucht, dann ggf. Hilfe eingeholt.
+
+3. Zwischenziele überprüfen & Kurskorrekturen vornehmen:
+
+Erste Komponenten und Endpunkte wurden erstellt und getestet.
+
+Erste kleine Kurskorrektur: Zusammenlegen von Frontend/Backend-Repos.
+
+4. Irrwege erkennen:
+
+Getrennte Repositories waren nicht zielführend – frühzeitig erkannt und angepasst.
+
+# K – Kontrollieren
+1. Meilensteine überprüfen:
+
+Erreichte Meilensteine werden regelmäßig im GitHub Project dokumentiert.
+
+Review der erledigten Aufgaben durch gegenseitige Kontrolle (Code Review).
+
+2. Vergleich von Planung und Umsetzung:
+
+Der aktuelle Stand stimmt weitgehend mit dem ursprünglichen Plan überein.
+
+Leichte Verzögerungen wurden durch eingeplante Pufferzeit abgefedert.
+
+3. Qualitätskontrolle:
+
+Code wird getestet (lokal & manuell).
+
+Dokumentation und Kommentare werden mitgeführt.
+
+4. Abnahmekriterien überprüfen:
+
+Die wichtigsten Anforderungen (Funktion, Struktur, Zusammenarbeit) werden regelmäßig abgeglichen.
+
+Anforderungen aus Modul 431 werden berücksichtigt.
+
+# A – Auswerten
+1. Reflexion über das Produkt:
+
+Die Anwendung ist funktional und entspricht der Zielvorgabe.
+
+Rückmeldungen zeigen, dass das Projekt klar strukturiert und nachvollziehbar ist.
+
+2. Reflexion über den Prozess:
+
+Gute Zusammenarbeit trotz technischer Probleme zu Beginn.
+
+GitHub Project hat sich als nützliches Planungswerkzeug erwiesen.
+
+3. Reflexion über die Zusammenarbeit:
+
+Kommunikation war offen und lösungsorientiert.
+
+Gemeinsames Problemlösen hat zur Verbesserung der Teamarbeit beigetragen.
+
+4. Optimierung formulieren:
+
+Nächstes Mal frühere Abstimmung zur Repositories-Struktur.
+
+Frühzeitig gemeinsame Code-Konventionen und Push-Richtlinien definieren.
+
+5. Erkenntnisse zusammenfassen:
+
+GitHub-Prozesse besser verstanden.
+
+Agile Methoden (z. B. Scrum-light) fördern Übersicht und Zusammenarbeit.
+
+Künftig noch stärkere Fokussierung auf Meilensteinplanung und Rollenverteilung.
