@@ -1,4 +1,4 @@
-# I – Informationen beschaffen
+# I – Informieren
 1. Auftrag klären:
 
 Ziel ist die Erstellung einer vollständigen Webanwendung mit Frontend und Backend.
