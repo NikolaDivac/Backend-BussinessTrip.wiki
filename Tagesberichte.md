@@ -12,3 +12,5 @@ Gemeinsam haben wir ausserdem ein GitHub Project erstellt, in dem wir die Planun
 
 # Tag 2
 Heute haben wir unseren Fokus auf das Github gesetzt. Wir haben die Projects Issues erstellt, sowie das Wiki. Die Tagesberichte wurden heute erstellt und ins Wiki eingefügt. Bohdan hat Nikola kurz alles zu den Problemen erklärt und wie man dies genau behebt.
+
+![image](https://github.com/user-attachments/assets/273324ef-a1fc-41b0-a44b-f38557b05c32)
