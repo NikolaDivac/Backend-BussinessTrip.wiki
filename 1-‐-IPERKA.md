@@ -1,4 +1,4 @@
-# I – Informieren
+# 1.1 I – Informieren
 ## 1. Auftrag klären:
 
 Ziel ist die Erstellung einer vollständigen Webanwendung mit Frontend und Backend.
@@ -29,7 +29,7 @@ Zielgruppe sind Lehrpersonen und Projektbeteiligte.
 
 Abgabetermin: [Bitte konkretes Datum eintragen, z. B. 15.07.2025].
 
-# P – Planen
+# 1.2 P – Planen
 ## 1. Ziel definieren:
 
 Fertige, funktionierende Webanwendung mit sauberem Code, nutzbarer Oberfläche und funktionierender Datenlogik.
@@ -54,7 +54,7 @@ Pufferzeiten für Probleme oder Änderungen eingeplant.
 
 Meilensteine z. B. Setup abgeschlossen, erste Verbindung Frontend ↔ Backend, Tests bestanden.
 
-# E – Entscheiden
+# 1.3 E – Entscheiden
 ## 1. Vorgehen festlegen:
 
 Gemeinsame Entscheidung: agile Arbeitsweise, enge Kommunikation über kurze Besprechungen.
@@ -73,7 +73,7 @@ Vorteile eines zentralen Repositories: bessere Übersicht, einfachere Integratio
 
 Entscheidung für moderne Technologien: React für UI, Node.js/Express für Serverlogik.
 
-# R – Realisieren
+# 1.4 R – Realisieren
 ## 1. Zielausrichtung überprüfen:
 
 Regelmässiger Abgleich mit ursprünglichem Projektziel.
@@ -96,7 +96,7 @@ Erste kleine Kurskorrektur: Zusammenlegen von Frontend/Backend-Repos.
 
 Getrennte Repositories waren nicht zielführend – frühzeitig erkannt und angepasst.
 
-# K – Kontrollieren
+# 1.5 K – Kontrollieren
 ## 1. Meilensteine überprüfen:
 
 Erreichte Meilensteine werden regelmäßig im GitHub Project dokumentiert.
@@ -121,7 +121,7 @@ Die wichtigsten Anforderungen (Funktion, Struktur, Zusammenarbeit) werden regelm
 
 Anforderungen aus Modul 431 werden berücksichtigt.
 
-# A – Auswerten
+# 1.6 A – Auswerten
 ## 1. Reflexion über das Produkt:
 
 Die Anwendung ist funktional und entspricht der Zielvorgabe.
