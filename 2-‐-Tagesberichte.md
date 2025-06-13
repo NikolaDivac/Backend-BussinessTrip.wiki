@@ -25,3 +25,7 @@ Danach wurde der Tagesbericht Bereich neu organisiert und die alten Dateien wurd
 Die User Storys wurden eingetragen, die User Storys für: Mitarbeiter, Civilian und Boss.
 
 Zuletzt hat Bohdan heute die Skizzen gezeichnet und diese wurden schlussendlich im Kapitel 4 im Wiki eingefügt.
+
+![image](https://github.com/user-attachments/assets/2403b21f-5b04-42e8-a4bf-fee83cc535ce)
+
+![Screenshot 2025-06-13 163656](https://github.com/user-attachments/assets/4d1303e1-ceab-452a-8ad1-d2e190453227)
