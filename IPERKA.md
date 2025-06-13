@@ -1,7 +1,7 @@
-Auftrag klären:
+# Auftrag klären:
 Der Auftrag besteht darin, ein gemeinsames Webprojekt zu entwickeln. Anfangs dachten wir, dass zwei separate Repositories (Frontend & Backend) notwendig seien, haben aber erfahren, dass wir dies in einem Projekt zusammenführen sollen. Ziel ist die Entwicklung einer Anwendung mit klarer Rollenverteilung zwischen Frontend und Backend.
 
-Informationen beschaffen:
+# **I**nformationen beschaffen:
 Wir haben uns über die Anforderungen des Projekts, die eingesetzten Technologien (z. B. React, Node.js), GitHub Workflows sowie die Aufgabenverteilung informiert. Zusätzlich wurde recherchiert, wie man GitHub Projects zur Projektplanung effektiv nutzen kann.
 
 Informationen sortieren, ordnen, werten:
@@ -34,7 +34,7 @@ Wozu soll es genutzt werden? → Zum Nachweis von Kompetenz und für die Bewertu
 
 Bis wann muss die Aufgabe erfüllt sein? → [Abgabetermin eintragen, z. B. 15.07.2025].
 
-2.2 Planen
+# **P**lanen
 Ziel definieren:
 
 Ein funktionierendes Webprojekt mit sauberer Trennung von Frontend und Backend, Versionierung über GitHub, dokumentierter Code und nachvollziehbare Projektplanung.
