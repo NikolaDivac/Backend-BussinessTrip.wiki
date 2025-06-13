@@ -6,5 +6,9 @@ Nikola hatte anfänglich kleinere Probleme beim Verknüpfen der GitHub-Repositor
 Währenddessen hat sich Bohdan mit dem vorhandenen Code beschäftigt und diesen analysiert, um sich einen Überblick zu verschaffen.
 
 Gemeinsam haben wir ausserdem ein GitHub Project erstellt, in dem wir die Planung und Organisation unseres Projekts dokumentieren. Dort werden auch alle Aufgaben und der Fortschritt nachverfolgt.
+
+![Screenshot 2025-06-13 150705](https://github.com/user-attachments/assets/eba09708-b9ee-4811-b1bd-8609b9be313d)
+![Screenshot 2025-06-13 150725](https://github.com/user-attachments/assets/57c4ef05-d895-4804-b94a-f24d9e0b2f69)
+
 # Tag 2
 Heute haben wir unseren Fokus auf das Github gesetzt. Wir haben die Projects Issues erstellt, sowie das Wiki. Die Tagesberichte wurden heute erstellt und ins Wiki eingefügt. Bohdan hat Nikola kurz alles zu den Problemen erklärt und wie man dies genau behebt.
