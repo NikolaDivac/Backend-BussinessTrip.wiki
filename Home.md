@@ -10,3 +10,5 @@ Wir entwickeln gemeinsam eine Webanwendung mit Frontend und Backend. Ziel ist es
 
 3 - [User Stories](https://github.com/NikolaDivac/Backend-BussinessTrip/wiki/User-Stories)
 
+4 - [Skizzen](https://github.com/NikolaDivac/Backend-BussinessTrip/wiki/4-%E2%80%90-Skizzen)
+
