@@ -1,1 +1,0 @@
-Heute haben wir unseren Fokus auf das Github gesetzt. Wir haben die Projects Issues erstellt, sowie das Wiki. Die Tagesberichte wurden heute erstellt und ins Wiki eingefügt. Bohdan hat Nikola kurz alles zu den Problemen erklärt und wie man dies genau behebt. 
