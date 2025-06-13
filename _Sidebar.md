@@ -1,1 +1,1 @@
-xycsaw
+![Computer mit Code Zeilen im Hintergrund.](https://tenor.com/search/programming-gifs)
