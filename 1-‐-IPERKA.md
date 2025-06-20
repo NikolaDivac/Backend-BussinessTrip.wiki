@@ -105,4 +105,31 @@ o Backend: Java Spring Boot und Spring Data JPA / REST
 
 # 1.5 K – Kontrollieren
 
-# 1.6 A – Auswerten
+- Meilensteine überprüfen
+
+- Vergleich von Planung und Umsetzung
+
+- Checkliste, eigene und Fremdkontrolle
+
+- Qualitätskontrolle
+
+- Abnahmekriterien überprüfen
+
+Fragen:
+
+• Sind alle Abmachungen klar und halten sich alle daran? => Ja
+
+• Können die Ziele und Teilziele erreicht werden? => Ja 
+
+• Werden Kontroll-Instrumente wie Checklisten etc. eingesetzt und gibt es Konsequenzen, wenn 
+Mängel erkannt werden? => Wir benutzten GitHub Projects. falls Mängel erkannt werden, wird die Person, welche dafür zuständig ist, darauf aufmerksam gemacht.
+
+• Stimmt die Qualität des Produktes, bewährt sich das Produkt in Tests? => Ja
+
+• Sind alle Teile der Abmachungen und Vereinbarungen berücksichtigt oder hat man etwas 
+vergessen? => Nach dem Untersuchen der Abmachung und des Projektes wurde kein Mangel an Sachen gefunden.
+
+• Werden Missstände offen kommuniziert? => Falls es Missverstände gab, wurden sie offen entgegengenommen.
+
+• Ist das Produkt aktuell, sind allfällige Änderungen nachgetragen und Abmachungen 
+eingehalten worden? => Das Projekt ist aktuell und alle Änderungen werden am Ende von Tag von dem persönlichen Laptop auf Github gepusht.
