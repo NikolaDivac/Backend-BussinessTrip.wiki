@@ -8,7 +8,7 @@ Wir entwickeln gemeinsam eine Webanwendung mit Frontend und Backend. Ziel ist es
 
 2 - [Tagesberichte](https://github.com/NikolaDivac/Backend-BussinessTrip/wiki/2-%E2%80%90-Tagesberichte)
 
-3 - [User Stories](https://github.com/NikolaDivac/Backend-BussinessTrip/wiki/User-Stories)
+3 - [User Stories](https://github.com/NikolaDivac/Backend-BussinessTrip/wiki/3-%E2%80%90-User-Stories)
 
 4 - [Skizzen](https://github.com/NikolaDivac/Backend-BussinessTrip/wiki/4-%E2%80%90-Skizzen)
 
