@@ -4,7 +4,7 @@ Wir entwickeln gemeinsam eine Webanwendung mit Frontend und Backend. Ziel ist es
 
 **_Kapitel:_**
 
-1 - [IPERKA](https://github.com/NikolaDivac/Backend-BussinessTrip/wiki/IPERKA)
+1 - [IPERKA](https://github.com/NikolaDivac/Backend-BussinessTrip/wiki/1-%E2%80%90-IPERKA)
 
 2 - [Tagesberichte](https://github.com/NikolaDivac/Backend-BussinessTrip/wiki/Tagesberichte)
 
