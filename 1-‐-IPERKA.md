@@ -131,3 +131,23 @@ vergessen? => Nach dem Untersuchen der Abmachung und des Projektes wurde kein Ma
 
 • Ist das Produkt aktuell, sind allfällige Änderungen nachgetragen und Abmachungen 
 eingehalten worden? => Das Projekt ist aktuell und alle Änderungen werden am Ende von Tag von dem persönlichen Laptop auf Github gepusht.
+
+# 1.6 A – Auswertung
+
+• Sind alle Ziele erreicht worden? => Die meisten sind erreicht worden.
+
+• Wurden die Ressourcen, das Material, die Personen, die Zeit optimal eingesetzt? => Ja, alles wurde optimal eingesetzt.
+
+• Wo gibt es Verbesserungsideen zum Produkt, zum Prozess, zur Zusammenarbeit? => Es könnte ein wenig smoother laufen, aber ansonsten ist es sehr gut.
+
+• Wie war der Umgang im Team? => Wir hatten beide viel Spass und obwohl es gewisse Hürden hatte, wurden sie meistens im Team bezwungen.
+
+• Was machen wir/ich das nächste Mal anders/besser? => Wir werden unsere Rechtschreibung verbessern und es besser zeitlich koordinieren.
+
+• Haben wir uns aufgrund dieser Erfahrung verändert/etwas gelernt/Erkenntnisse gewonnen? => Wir haben gelernt, wie man besser unter Zeitdruck arbeitet und wie man eine Dokumentation im Github schreibt.
+
+• Wie werden die Verantwortlichkeiten das nächste Mal gehandhabt?
+
+• Informations-und Wissensmanagement?
+
+• Wer ist über den Abschluss der Arbeit zu informieren?
