@@ -14,8 +14,6 @@ Folgende Anforderungen muss die App erfüllen:
 
 o Bearbeitet seine BT, Daten, Flüge Status
 
-• Projektmanager hat Kostenübersicht über alle Spesen
-
 • Mitarbeiter führt seine Spesenliste
 
 • Architektur: Trennung der View von der Logik React
