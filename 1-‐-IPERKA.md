@@ -1,5 +1,5 @@
 # 1.1 I – Informieren
-Dies sollte ein Business Trips Verwalter werden. Man sollte die Möglichkeit haben, die verschiedene Trips zu bearbeiten, die Preise zu sehen, Information zu den jeweiligen Trips zu sehen, der Boss sollte die Möglichkeit haben alles zu sehen und bearbeiten können. 
+Dies sollte ein Business Trips Verwalter werden. Man sollte die Möglichkeit haben, die verschiedene Trips zu bearbeiten, Information zu den jeweiligen Trips zu sehen, der Boss sollte die Möglichkeit haben alles zu sehen und bearbeiten können. 
 ## Fragen:
 
 • Wie lautet der Auftrag oder die Aufgabe? 
